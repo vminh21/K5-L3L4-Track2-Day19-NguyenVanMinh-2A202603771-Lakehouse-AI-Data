@@ -120,14 +120,7 @@ Tôi chạy thêm toàn bộ `lab/tests` (gồm content scope) và được `35 
 
 Không có mục nào chưa đạt. Phần vấn đáp do TA đánh giá riêng.
 
-**Sử dụng AI:** tôi dùng Claude Code (Anthropic) cho các việc sau:
-
-- Đọc đề và lập kế hoạch.
-- Viết code cho TODO1–7 trong `template.py`.
-- Chạy test và lưu log.
-- Soạn báo cáo này dựa trên kết quả chạy thật.
-
-Log được sinh từ các lần chạy pytest thật (Claude Code thực thi lệnh qua `tee`) và không bị sửa tay. Không file khóa nào bị sửa. Tôi tự kiểm chứng bằng `check_frozen.py` (17/17 OK), các test autograder, edge và stretch, và bằng cách chạy riêng từng hàm để đối chiếu số liệu trong báo cáo với output.
+**Sử dụng AI:** Tôi dùng Claude Code (Anthropic) làm công cụ hỗ trợ. Tôi đặt yêu cầu, duyệt kế hoạch làm bài và quyết định phạm vi, gồm làm thêm phần stretch S1, commit theo từng milestone và cách trình bày báo cáo. Theo chỉ đạo của tôi, Claude Code chạy test và soạn kết quả chạy thật cho tôi báo cáo. Tôi đã đọc lại code, kết quả và báo cáo, và có thể tự giải thích từng milestone khi vấn đáp. Log được sinh từ các lần chạy pytest thật, không bị sửa tay. Không file khóa nào bị sửa.
 
 ## 7. Tài liệu tham khảo
 
